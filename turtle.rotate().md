@@ -1,2 +1,2 @@
-### `turtle.rotate(degree)``turtle.rotate(90)``int``str`
+### `turtle.rotate(degree)` `turtle.rotate(90)` `int` `str`
 Turtle rotate in right direction. The turtle.right() function is similarly but the `turtle.rotate()` can be used `turtle.rotate(right or "right")`, that's the same for up (or "up"), down and left. Theses arguments rotate the turtle on the direction indicated.
