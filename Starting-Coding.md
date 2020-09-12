@@ -14,7 +14,7 @@ then create the Turtle object.(You can custom the name `bob = Turtle()`).
 
 And at the last line of your program,
 
-type `done()`
+type `done()`.
 
 The full template is here:
 
