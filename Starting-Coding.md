@@ -24,7 +24,7 @@ from turtle import *
 screen()
 fred = Turtle()
 
-*code*
+_code_
 
 done()
 ```
