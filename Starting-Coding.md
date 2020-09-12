@@ -6,10 +6,8 @@ For start create forms, you need to import the library in your program.
 
 
 
-With this line, you can use the turtle module!
+With this line, you can use the turtle module! Begin with:
 
-Begin with:
-
-`screen()`  (For more informations go in )
+`screen()`  For more informations go in [Functions](https://github.com/Nico-hub856/Turtle/wiki/Functions).
 
 to create your canvas.
