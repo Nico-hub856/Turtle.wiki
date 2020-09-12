@@ -10,6 +10,6 @@ With this line, you can use the turtle module!
 
 Begin with:
 
-`screen()`
+`screen()`  (For more informations go in )
 
 to create your canvas.
