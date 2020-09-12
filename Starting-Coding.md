@@ -1,4 +1,4 @@
-For start create forms, you need to import the library in your program.
+For start create forms, you need to import the library in your program. IMPORTANT! YOUR PROGRAM MUST BE IN THE SAME FOLDER OF THE MODULE.
 
 `from turtle import *` 
 
@@ -19,9 +19,15 @@ type `done()`
 The full template is here:
 
 ```
-python
+from turtle import *
 
-hello
+screen()
+
+fred = Turtle()
+
+
+
+done()
 ```
 You can code now
 
