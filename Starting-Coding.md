@@ -1,4 +1,4 @@
-For start create forms, you need to import the library in your program. IMPORTANT! YOUR PROGRAM MUST BE IN THE SAME FOLDER OF THE MODULE.
+For start create forms, you need to import the library in your program. IMPORTANT! YOUR PROGRAM MUST BE IN THE SAME FOLDER AS THE MODULE.
 
 `from turtle import *` 
 
