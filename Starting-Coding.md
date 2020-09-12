@@ -22,9 +22,7 @@ The full template is here:
 from turtle import *
 
 screen()
-
 fred = Turtle()
-
 
 
 done()
