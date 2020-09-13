@@ -6,7 +6,7 @@ With this line, you can use the turtle module! Begin with:
 
 `screen()` 
 
-to create your canvas (for more informations go in [Functions](https://github.com/Nico-hub856/Turtle/wiki/Functions)).
+to create your canvas this is necessary or else the program doesn't work.
 
 then create the Turtle object.(You can custom the name `bob = Turtle()`).
 
