@@ -1,2 +1,2 @@
 ### `turtle.right(degree)` `turtle.right(90)` `int`
-Turtle turn in right direction.
+Turtle turn in left direction.
